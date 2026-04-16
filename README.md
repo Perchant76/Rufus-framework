@@ -1,4 +1,4 @@
-# ProbeScan — Professional Penetration Testing Framework
+# Rufus-Framework — Professional Penetration Testing Framework
 
 A native desktop application built with **Tauri 2 + Rust + React** for professional web and server penetration testing.
 
